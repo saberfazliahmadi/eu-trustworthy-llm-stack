@@ -6,6 +6,10 @@
 
 > **Disclaimer:** Educational & engineering reference prototype using a fictional employer (`ExampleHR Demo GmbH`) and synthetic data. Not legal advice, and not certified or approved for production use in high-risk HR decisions.
 
+<p align="center">
+  <img src="docs/overview/eu_trustworthy_llm_stack_flow.gif" alt="How to Stop AI Hallucinations, Attacks &amp; Bias — 5-Layer Safety Blueprint (EU Trustworthy LLM Stack)" width="660">
+</p>
+
 ## What This Project Is (In Plain English)
 
 **ExampleHR Assistant** is a fictional AI assistant for HR and careers in Germany. It answers questions about company HR policy and helps
@@ -435,7 +439,7 @@ docker compose --profile audit run audit    # run all audits once
 ```text
 eu-trustworthy-llm-stack/
 ├── data/                  hr_policies/ (10 docs), rag_eval.json, safety_eval.csv, red_team_attacks.json, cv_fairness_samples.json
-├── docs/overview/         slide deck (PDF) and the two infographics
+├── docs/overview/         animated overview GIF, slide deck (PDF) and the two infographics
 ├── src/trust_llm/         providers/ rag/ guardrails/ evaluation/ fairness/ robustness/ security/ api/ cli.py audits.py
 ├── labs/                  3 executed notebooks (attention & SFT masking, KL & GRPO, probing & activation patching)
 ├── governance/            MODEL_CARD.md, DATA_STATEMENT.md, EU_AI_ACT_COMPLIANCE.md
